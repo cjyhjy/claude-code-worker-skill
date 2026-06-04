@@ -74,11 +74,11 @@ Worker 本身只负责执行流程编排，完整效果需要配合以下 skill�
 
 | Skill | 仓库 | 作用 |
 |-------|------|------|
-| **screen-eye** | (待发布) | 截图 + 本地视觉模型解读 |
-| **mouse-ops** | (待发布) | GUI 鼠标/键盘自动化 |
-| **image-vision** | (待发布) | 图片内容分析 + OCR |
-| **find-skill** | (待发布) | 自主方案搜索 |
-| **gen-docx** | (待发布) | 中文排版文档生成 |
+| **screen-eye** | [cjyhjy/screen-eye-skill](https://github.com/cjyhjy/screen-eye-skill) | 截图 + 本地视觉模型解读 |
+| **mouse-ops** | [cjyhjy/mouse-ops-skill](https://github.com/cjyhjy/mouse-ops-skill) | GUI 鼠标/键盘自动化 |
+| **image-vision** | [cjyhjy/image-vision-skill](https://github.com/cjyhjy/image-vision-skill) | 图片内容分析 + OCR |
+| **find-skill** | [cjyhjy/find-skill-skill](https://github.com/cjyhjy/find-skill-skill) | 自主方案搜索 |
+| **gen-docx** | [cjyhjy/gen-docx-skill](https://github.com/cjyhjy/gen-docx-skill) | 中文排版文档生成 |
 
 > 即使不安装任何其他 skill，Worker 也能独立完成纯代码任务。
 

@@ -88,11 +88,11 @@ description: 自主完成项目的标准流程——目标拆解、自我纠错�
 
 | 能力 | Skill | 用途 |
 |------|-------|------|
-| 屏幕感知 | screen-eye | 截图 + 本地视觉模型解读，让纯文本模型"看见"屏幕 |
-| GUI 操作 | mouse-ops | 鼠标/键盘控制，与 screen-eye 形成"看→做"闭环 |
-| 图片理解 | image-vision | 分析指定图片内容，支持中文 OCR |
-| 方案搜索 | find-skill | 五级搜索策略（Web→Skill索引→GitHub→社区→问用户） |
-| 文档生成 | gen-docx / pdf / xlsx | 自动生成中文排版文档 |
+| 屏幕感知 | [screen-eye](https://github.com/cjyhjy/screen-eye-skill) | 截图 + 本地视觉模型解读，让纯文本模型"看见"屏幕 |
+| GUI 操作 | [mouse-ops](https://github.com/cjyhjy/mouse-ops-skill) | 鼠标/键盘控制，与 screen-eye 形成"看→做"闭环 |
+| 图片理解 | [image-vision](https://github.com/cjyhjy/image-vision-skill) | 分析指定图片内容，支持中文 OCR |
+| 方案搜索 | [find-skill](https://github.com/cjyhjy/find-skill-skill) | 五级搜索策略（Web→Skill索引→GitHub→社区→问用户） |
+| 文档生成 | [gen-docx](https://github.com/cjyhjy/gen-docx-skill) | 自动生成中文排版文档 |
 | 记忆系统 | Claude Code Memory | 跨会话经验持久化，自动关联，迭代成长 |
 
 ## 与 /goal 配合
